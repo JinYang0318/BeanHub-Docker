@@ -14,7 +14,7 @@ services:
       - beanhub-network
 
   setup-service:
-    build: setup-service
+    build: ../setup-service
     container_name: setup-service
     image: setup-service:latest
     depends_on:
