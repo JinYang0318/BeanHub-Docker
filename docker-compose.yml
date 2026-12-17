@@ -15,7 +15,7 @@ services:
 
   setup-service:
     build:
-      context: .
+      context: ../BeanHub-Setup-Service
       dockerfile: Dockerfile
     image: setup-service:${IMAGE_TAG:-latest}
     container_name: setup-service
