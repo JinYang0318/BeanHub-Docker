@@ -15,9 +15,10 @@ services:
 
   setup-service:
     build:
-      context: ../BeanHub-Setup-Service
+      context: .
+      dockerfile: Dockerfile
+    image: setup-service:${IMAGE_TAG:-latest}
     container_name: setup-service
-    image: setup-service:latest
     depends_on:
       - postgres
     environment:
